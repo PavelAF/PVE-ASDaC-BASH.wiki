@@ -33,7 +33,7 @@
 - - Добавление "чистого" бриджа с пробросом native vlan тэга (bridge->vlanX->bridge): **networkX = { bridge="Видимое описание", vtag=100, master="Главный интерфейс" }**
 - - Назначение прав доступа на машины: **access_roles = PVEAuditor PVEVMAdmin**
 - - Добавление дополнительных ролей из конфигурационного файла и назначение прав
-- - Machine: адаптация параметра к хостовой версии PVE/QEMU (понижение/повышение версии)
+- - **Machine**: адаптация параметра к хостовой версии PVE/QEMU (понижение/повышение версии)
 - - Обработка следующих настроек ВМ: **startup, tags, ostype, serialX, agent, scsihw, cpu, cores, memory, bios, bwlimit, description, args, arch, vga, kvm, rng0, acpi, machine, tablet**
 
 - Установка "декоративных" параметров:
