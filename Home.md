@@ -8,6 +8,7 @@
 - - Пароли на Linux ВМ: root | toor и user | resu (если есть)
 - - Пароль для EcoRouterOS: admin | admin
 - - Пароль для Eltex vESR: admin | password
+- - Пароль для Ideco NGFW: admin | admin
 - Базовое управление стендами:
 - - Включение/выключение учетных записей
 - - Установка паролей на учетные записи
