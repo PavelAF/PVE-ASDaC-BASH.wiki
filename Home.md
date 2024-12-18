@@ -39,8 +39,9 @@
 - - Добавление выключенного интерфейса: **networkX = { bridge="Видимое описание", state=down }**
 - - Добавление trunk интерфейса для ВМ: **networkX = { bridge="Видимое описание", trunks=100;200;300 }**
 - - Добавление тэга VLAN для интерфейса: **networkX = { bridge="Видимое описание", tag=100 }**
+- - Добавление особых привилегий на сетевой интерфейс (применяется в PVE версии 8+): **networkX = { bridge="Видимое описание", access_role=PVESDNUser }**
 - - Добавление "чистого" бриджа с пробросом тегированного VLAN-а из другого бриджа (**Bridge**<-vlanX<-MasterBridge): **networkX = { bridge="Видимое описание", vtag=100, master="Главный интерфейс" }**
-- - Назначение прав доступа на машины: **access_roles = PVEAuditor PVEVMAdmin**
+- - Назначение прав доступа на машины: **access_role = PVEVMAdmin**
 - - Добавление дополнительных ролей из конфигурационного файла и назначение прав
 - - **Machine**: адаптация параметра к хостовой версии PVE/QEMU (понижение/повышение версии)
 - - Обработка следующих настроек ВМ: **startup, tags, ostype, serialX, agent, scsihw, cpu, cores, memory, bios, bwlimit, description, args, arch, vga, kvm, rng0, acpi, machine, tablet**
