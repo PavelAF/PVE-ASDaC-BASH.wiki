@@ -9,7 +9,7 @@
 - - Пароль для EcoRouterOS: admin | admin
 - - Пароль для Eltex vESR: admin | password
 - - Пароль для Ideco NGFW: admin | admin
-- **Какой преднастрой был сделан? [общий](https://telegra.ph/Nastrojka-ISP-dlya-39-stendov-03-07), [дополнительно для ДЭ и ISP](https://telegra.ph/Prednastroj-dlya-ASDaC-DE39-2025-09-16)**
+- **Какой преднастрой был сделан? [общий](https://telegra.ph/Nastrojka-ISP-dlya-39-stendov-03-07), [дополнительно для ДЭ, ISP и Alt-SW (РЧ)](https://telegra.ph/Prednastroj-dlya-ASDaC-DE39-2025-09-16)**
 - Базовое управление стендами:
 - - Включение/выключение учетных записей
 - - Установка паролей на учетные записи
