@@ -50,6 +50,8 @@
 - - **[testing_api branch]** Добавление особых привилегий на сетевой интерфейс (применяется в PVE версии 8+): **network_X = { bridge="Видимое описание", access_role=PVESDNUser }**
 - - **[testing_api branch]** Принудительное включение VLAN Aware на интерфейсе: **network_X = { bridge="Видимое описание", vlan_aware=1 }**
 - - **[testing_api branch]** Включение опций фаервола для ВМ (для работы фаервола необходимо глобально его включить на уровне кластера и ноды): **firewall_opt = { enabled=1, dhcp=1 }**
+- - **[testing_api branch]** Назначение/генерация MAC-адреса для сетевых интерфейсов (глобально, формат произвольный): **netifs_mac = 1C:87:XX:40**
+- - **[testing_api branch]** Назначение/генерация MAC-адреса для сетевых интерфейсов (для конкретного интерфейса): **network_X = { bridge="Видимое описание", mac=X }**
 - - Обработка следующих настроек ВМ: **startup, tags, ostype, serialX, agent, scsihw, cpu, cores, memory, bios, bwlimit, description, args, arch, vga, kvm, rng0, acpi, machine, tablet**
 
 - Установка "декоративных" параметров:
