@@ -51,7 +51,7 @@
 - - **[testing_api branch]** Принудительное включение VLAN Aware на интерфейсе: **network_X = { bridge="Видимое описание", vlan_aware=1 }**
 - - **[testing_api branch]** Включение опций фаервола для ВМ (для работы фаервола необходимо глобально его включить на уровне кластера и ноды): **firewall_opt = { enabled=1, dhcp=1 }**
 - - **[testing_api branch]** Назначение/генерация MAC-адреса для сетевых интерфейсов (глобально, формат произвольный): **netifs_mac = 1C:87:XX:40**
-- - **[testing_api branch]** Назначение/генерация MAC-адреса для сетевых интерфейсов (для конкретного интерфейса): **network_X = { bridge="Видимое описание", mac=X }**
+- - **[testing_api branch]** Настройка/генерация MAC-адреса для конкретного сетевого интерфейса: **network_X = { bridge="Видимое описание", mac=X }**
 - - Обработка следующих настроек ВМ: **startup, tags, ostype, serialX, agent, scsihw, cpu, cores, memory, bios, bwlimit, description, args, arch, vga, kvm, rng0, acpi, tablet**
 - - **[testing_api branch]** Обработка следующих настроек ВМ: **bios (uefi tweak), reboot, startdate, tdf, cpulimit, cpuunits, balloon, hotplug**
 - Установка "декоративных" параметров:
