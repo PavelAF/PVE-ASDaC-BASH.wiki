@@ -5,10 +5,10 @@
 - Поддержка функций для развертывания большинства Linux-дистрибутивов
 - Базовый подгружаемый конфиг-файл имеет пре-сконфигурированные варианты развертки стендов для _**демэкзамена**_ 09.02.06-2025 "_**Сетевое и системное администрирование**_" (ГИА СПО)
 - - Базовые шаблоны: Альт JeOS, Альт Сервер, Альт Рабочая станция, Eltex vESR, EcoRouterOS, Ideco NGFW
-- - Пароли на Linux ВМ: `root | toor` и `user | resu` (если есть)
-- - Пароль для EcoRouterOS: `admin | admin`
-- - Пароль для Eltex vESR: `admin | password`
-- - Пароль для Ideco NGFW: `admin | admin`
+- - Пароли на **Linux ВМ**: `root | toor` и `user | resu` (если есть)
+- - Пароль для **EcoRouterOS**: `admin | admin`
+- - Пароль для **Eltex vESR**: `admin | password`
+- - Пароль для **Ideco NGFW**: `admin | admin`
 - **Какой преднастрой был сделан? [общий](https://telegra.ph/Nastrojka-ISP-dlya-39-stendov-03-07), дополнительно для ДЭ, ISP и Alt-SW (РЧ): [2026](https://telegra.ph/Prednastroj-dlya-ASDaC-DE39-2026-07-21), [2025](https://telegra.ph/Prednastroj-dlya-ASDaC-DE39-2025-09-16)**
 - Базовое управление стендами:
 - - Включение/выключение учетных записей
