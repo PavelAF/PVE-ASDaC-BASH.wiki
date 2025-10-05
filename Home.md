@@ -39,7 +39,7 @@
 - - **[exp_api branch]** Настройка доп. опций диска: **disk_X_opt = { ... }** (так же и для boot_disk)
 - - - Настройка доп. опции диска: **disk_1_opt = { iothread = 1 }**
 - - - Поддержка qcow2 overlay дисков через доп. опцию: **boot_disk_0_opt = { overlay_img = %путь_до_диска% }**. В качестве base образа выступает образ, указанный в основной настройке (в примере - boot_disk_0 = XXX)
-- - **[exp_api branch]** Добавление ISO диска к ВМ: **iso_0 = https://disk.yandex.ru/d/xxxxxxxx**
+- - **[exp_api branch]** Добавление ISO образа к ВМ: **iso_0 = https://disk.yandex.ru/d/xxxxxxxx**
 - - **[exp_api branch]** Добавление фильтра в конфигурацию для проверки соответствию требованиям к хосту PVE для развертывания конфигурации
 - - - Объявляется в секции `[stand_config]`, название параметра: **deployment_condition**. 
 - - - Пример: **deployment_condition = PVE > 8.0 && IS_ALT_OS == false**
