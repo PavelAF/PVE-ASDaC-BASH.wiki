@@ -31,6 +31,9 @@
 - - Создание и импортирование своей конфигурации из локального хранилища, URL и Яндекс.Диск URL
 - - Просмотр и экспортирование "сырой" конфигурации в файл: ключ **-sh**
 - - Добавление образов дисков возможна с локального хранилища, хранилища PVE и загрузка образа по URL и Яндекс.Диск URL (прямая ссылка или URL/папка/файл)
+- - - URL и Яндекс.Диск: **disk_X = https://disk.yandex.ru/d/xxxxxxxx**
+- - - Локальный путь: **disk_X = images/test.qcow2** так и **disk_X = ../images/test.qcow2** и **disk_X = /root/images/test.qcow2**
+- - - **[testing_api branch]** Из хранилища PVE: **disk_X = local:import/Alt_Server.qcow2**
 - - Добавление образов загрузочных дисков: **boot_disk_X = https://disk.yandex.ru/d/xxxxxxxx**
 - - Добавление образов дисков: **disk_X = local:import/Alt_Server.qcow2**
 - - Добавление пустых дисков: **disk_X = 1 Gb**
