@@ -61,14 +61,16 @@
 - - Добавление trunk интерфейса для ВМ с фиксированным списком allowed-vlans: **network_X = { bridge="Видимое описание", trunks=100;200;300 }**
 - - Добавление тэга VLAN для интерфейса: **network_X = { bridge="Видимое описание", tag=100 }**
 - - Добавление "чистого" бриджа с пробросом тегированного VLAN-а из другого бриджа (**Bridge**<-vlanX<-MasterBridge): **network_X = { bridge="Видимое описание", vtag=100, master="Главный интерфейс" }**
-- - Назначение прав доступа на машины: **access_role = PVEVMAdmin**
-- - Добавление дополнительных ролей из конфигурационного файла и назначение прав
-- - **Machine**: адаптация параметра к хостовой версии PVE/QEMU (понижение/повышение версии)
+- - **[testing_api branch]** Добавление OVSBridge интерфейса: **network_X = { bridge="Видимое описание", type=OVSBridge }**
+- - **[testing_api branch]** Добавление ovs_options для OVSBridge интерфейса: **network_X = { bridge="Видимое описание", type=OVSBridge, ovs_options="other_config:forward-bpdu=true" }**
 - - **[testing_api branch]** Добавление особых привилегий на сетевой интерфейс (применяется в PVE версии 8+): **network_X = { bridge="Видимое описание", access_role=PVESDNUser }**
 - - **[testing_api branch]** Принудительное включение VLAN Aware на интерфейсе: **network_X = { bridge="Видимое описание", vlan_aware=1 }**
 - - **[testing_api branch]** Включение опций фаервола для ВМ (для работы фаервола необходимо глобально его включить на уровне кластера и ноды): **firewall_opt = { enabled=1, dhcp=1 }**
 - - **[testing_api branch]** Назначение/генерация MAC-адреса для сетевых интерфейсов (глобально, формат произвольный): **netifs_mac = 1C:87:XX:40**
 - - **[testing_api branch]** Настройка/генерация MAC-адреса для конкретного сетевого интерфейса: **network_X = { bridge="Видимое описание", mac=X }**
+- - Назначение прав доступа на машины: **access_role = PVEVMAdmin**
+- - Добавление дополнительных ролей из конфигурационного файла и назначение прав
+- - **Machine**: адаптация параметра к хостовой версии PVE/QEMU (понижение/повышение версии)
 - - Обработка следующих настроек ВМ: **startup, tags, ostype, serialX, agent, scsihw, cpu, cores, memory, bios, bwlimit, description, args, arch, vga, kvm, rng0, acpi, tablet**
 - - **[testing_api branch]** Обработка следующих настроек ВМ: **bios (uefi tweak), reboot, startdate, tdf, cpulimit, cpuunits, balloon, hotplug**
 - Установка "декоративных" параметров:
