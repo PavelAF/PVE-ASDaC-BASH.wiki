@@ -39,7 +39,7 @@
 - - Добавление пустых дисков: **disk_X = 1 Gb**
 - - Создание шаблонов конфигурации и линкование к ВМ настройкой **config_template = Alt-Server_10.1**
 - - Выбор типа диска: **disk_type = ide**
-- - **[testing_api branch]** Настройка доп. опций диска: **disk_X_opt = { ... }** (так же и для boot_disk)
+- - **[testing_api branch]** Настройка доп. опций диска: **disk_X_opt = { ... }** (так же и для boot_disk и iso)
 - - - Общие доп. опции для всех дисков: **disk_opt = { disk_type=sata, disk_opts="iothread = 1, cache=writeback" }**
 - - - Настройка доп. опции диска: **disk_1_opt = { disk_opts="iothread = 1" }**
 - - - Настройка типа диска (ide|sata|scai|virtio): **iso_1_opt = { disk_type=sata }**
