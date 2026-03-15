@@ -40,7 +40,9 @@
 - - Создание шаблонов конфигурации и линкование к ВМ настройкой **config_template = Alt-Server_10.1**
 - - Выбор типа диска: **disk_type = ide**
 - - **[testing_api branch]** Настройка доп. опций диска: **disk_X_opt = { ... }** (так же и для boot_disk)
-- - - Настройка доп. опции диска: **disk_1_opt = { iothread = 1 }**
+- - - Общие доп. опции для всех дисков: **disk_opt = { disk_type=sata, disk_opts="iothread = 1, cache=writeback" }**
+- - - Настройка доп. опции диска: **disk_1_opt = { disk_opts="iothread = 1" }**
+- - - Настройка типа диска (ide|sata|scai|virtio): **iso_1_opt = { disk_type=sata }**
 - - - Поддержка qcow2 overlay дисков через доп. опцию: **boot_disk_0_opt = { overlay_img = %путь_до_диска% }**. В качестве base образа выступает образ, указанный в основной настройке (в примере - boot_disk_0 = XXX)
 - - - qcow2 overlay диски: для ускорения развертывания, full образы собираются без сжатия. Это не влияет на конечный размер дисков ВМ. При ограниченном свободном ОЗУ хоста (менее 16 ГБ) сжатие будет применяться автоматически. Так же эту опцию в конфигурации можно включить вручную: `config_base[convert_full_compress]=true`
 - - **[testing_api branch]** Добавление ISO образа к ВМ: **iso_0 = https://disk.yandex.ru/d/xxxxxxxx**
