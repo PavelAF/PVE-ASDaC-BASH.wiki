@@ -35,7 +35,7 @@
 - - - Локальный путь: **disk_X = images/test.qcow2** так и **disk_X = test.qcow2** и **disk_X = /root/images/test.qcow2**
 - - - **[testing_api branch]** Из хранилища PVE: **boot_iso_X = local:iso/Alt_Server.iso**
 - - Добавление образов загрузочных дисков: **boot_disk_X = https://disk.yandex.ru/d/xxxxxxxx**
-- - Добавление образов дисков: **disk_X = local:import/Alt_Server.qcow2**
+- - Добавление образов дисков: **disk_X = /root/Alt_Server.qcow2**
 - - Добавление пустых дисков: **disk_X = 1 Gb**
 - - Создание шаблонов конфигурации и линкование к ВМ настройкой **config_template = Alt-Server_10.1**
 - - Выбор типа диска: **disk_type = ide**
