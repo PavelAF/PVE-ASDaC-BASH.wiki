@@ -79,7 +79,7 @@
 - - Назначение прав доступа на машины: **access_role = PVEVMAdmin**
 - - Добавление дополнительных ролей из конфигурационного файла и назначение прав
 - - **Machine**: адаптация параметра к хостовой версии PVE/QEMU (понижение/повышение версии)
-- - **[testing_api branch]** **tags** - складываются со значением из template. Знак `!` в начале строки означает переопределение: **tags = ! tag1**
+- - **[testing_api branch]** **tags** - складываются со значением из template. Знак `!` в начале строки означает переопределение: **tags = ! manual-start**
 - - Обработка следующих настроек ВМ: **startup, tags, ostype, serialX, agent, scsihw, cpu, cores, memory, bios, bwlimit, description, args, arch, vga, kvm, rng0, acpi, tablet**
 - - **[testing_api branch]** Обработка следующих настроек ВМ: **bios (uefi tweak), reboot, startdate, tdf, cpulimit, cpuunits, balloon, hotplug**
 - Установка "декоративных" параметров:
